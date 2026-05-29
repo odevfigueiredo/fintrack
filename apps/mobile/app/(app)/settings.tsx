@@ -29,7 +29,7 @@ export default function SettingsScreen() {
 
     try {
       const result = await syncPendingTransactions();
-      setMessage(`${result.synced} transacao sincronizada. ${result.remaining} pendente.`);
+      setMessage(`${result.synced} transação sincronizada. ${result.remaining} pendente.`);
       await refreshPending();
     } catch (err) {
       setError(err instanceof Error ? err.message : "Não foi possível sincronizar");
@@ -46,8 +46,8 @@ export default function SettingsScreen() {
   return (
     <ScreenScroll>
       <ScreenHeader
-        title="Configuracoes"
-        subtitle="Sincronizacao offline, atalhos de navegacao e saida segura da conta."
+        title="Configurações"
+        subtitle="Sincronização offline, atalhos de navegação e saída segura da conta."
         badge={pending > 0 ? `${pending} offline` : "Tudo sincronizado"}
       />
       <ErrorText message={error} />
@@ -55,14 +55,14 @@ export default function SettingsScreen() {
 
       <AnimatedCard className="gap-3">
         <Text className="text-lg font-semibold text-white">Offline</Text>
-        <Text className="text-sm text-slate-400">{pending} transacao pendente no SQLite local.</Text>
+        <Text className="text-sm text-slate-400">{pending} transação pendente no SQLite local.</Text>
         <Button loading={loading} onPress={syncNow}>
           Sincronizar agora
         </Button>
       </AnimatedCard>
 
       <AnimatedCard className="gap-3" delay={70}>
-        <Text className="text-lg font-semibold text-white">Navegacao</Text>
+        <Text className="text-lg font-semibold text-white">Navegação</Text>
         <View className="flex-row gap-3">
           <Button variant="secondary" className="flex-1" onPress={() => router.push("/(app)/home")}>
             Home
@@ -74,8 +74,8 @@ export default function SettingsScreen() {
       </AnimatedCard>
 
       <Button variant="danger" onPress={logout}>
-          Sair
-        </Button>
+        Sair
+      </Button>
     </ScreenScroll>
   );
 }

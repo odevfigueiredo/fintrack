@@ -121,7 +121,7 @@ export default function GoalsScreen() {
         </View>
         <Field label="Prazo" value={form.deadline} onChangeText={(deadline) => setForm({ ...form, deadline })} placeholder="YYYY-MM-DD" />
         <Button loading={loading} onPress={submit}>
-          {editingId ? "Salvar alteracoes" : "Adicionar"}
+          {editingId ? "Salvar alterações" : "Adicionar"}
         </Button>
         {editingId ? (
           <Button variant="secondary" onPress={reset}>

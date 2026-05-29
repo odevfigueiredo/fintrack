@@ -4,18 +4,18 @@ export const transactionTypeSchema = z.enum(["income", "expense"]);
 export const categoryTypeSchema = z.enum(["income", "expense"]);
 
 export const moneySchema = z.coerce
-  .number({ invalid_type_error: "Valor invalido" })
+  .number({ invalid_type_error: "Valor inválido" })
   .positive("O valor deve ser maior que zero")
   .finite("O valor deve ser finito");
 
 export const registerSchema = z.object({
   name: z.string().min(2, "Informe seu nome"),
-  email: z.string().email("E-mail invalido").toLowerCase(),
+  email: z.string().email("E-mail inválido").toLowerCase(),
   password: z.string().min(8, "A senha precisa ter pelo menos 8 caracteres")
 });
 
 export const loginSchema = z.object({
-  email: z.string().email("E-mail invalido").toLowerCase(),
+  email: z.string().email("E-mail inválido").toLowerCase(),
   password: z.string().min(1, "Informe sua senha")
 });
 
@@ -28,12 +28,12 @@ export const createCategorySchema = z.object({
 export const updateCategorySchema = createCategorySchema.partial();
 
 export const createTransactionSchema = z.object({
-  title: z.string().min(2, "Titulo muito curto").max(120, "Titulo muito longo"),
+  title: z.string().min(2, "Título muito curto").max(120, "Título muito longo"),
   amount: moneySchema,
   type: transactionTypeSchema,
-  categoryId: z.string().min(1, "Categoria obrigatoria"),
+  categoryId: z.string().min(1, "Categoria obrigatória"),
   date: z.coerce.date(),
-  description: z.string().max(500, "Descricao muito longa").optional().nullable()
+  description: z.string().max(500, "Descrição muito longa").optional().nullable()
 });
 
 export const updateTransactionSchema = createTransactionSchema.partial();
@@ -50,7 +50,7 @@ export const transactionQuerySchema = z.object({
 });
 
 export const createGoalSchema = z.object({
-  title: z.string().min(2, "Titulo muito curto").max(120, "Titulo muito longo"),
+  title: z.string().min(2, "Título muito curto").max(120, "Título muito longo"),
   targetAmount: moneySchema,
   currentAmount: z.coerce.number().min(0).finite().optional().default(0),
   deadline: z.coerce.date()

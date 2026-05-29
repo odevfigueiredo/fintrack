@@ -53,15 +53,15 @@ export default function TransactionsScreen() {
   return (
     <ScreenScroll>
       <ScreenHeader
-        title="Transacoes"
-        subtitle="Filtre por mes e tipo, revise lancamentos e edite valores sem sair do fluxo."
-        badge={`${transactions.length} no periodo`}
+        title="Transações"
+        subtitle="Filtre por mês e tipo, revise lançamentos e edite valores sem sair do fluxo."
+        badge={`${transactions.length} no período`}
       />
 
       <ErrorText message={error} />
 
       <Card className="gap-4">
-        <Field label="Mes" value={month} onChangeText={setMonth} placeholder="YYYY-MM" />
+        <Field label="Mês" value={month} onChangeText={setMonth} placeholder="YYYY-MM" />
         <View className="flex-row gap-2">
           {[
             { label: "Todas", value: "" },
@@ -82,7 +82,7 @@ export default function TransactionsScreen() {
           ))}
         </View>
         <Button loading={loading} onPress={() => router.push("/(app)/new-transaction")}>
-          Nova transacao
+          Nova transação
         </Button>
       </Card>
 
@@ -113,7 +113,7 @@ export default function TransactionsScreen() {
           ))}
         </View>
       ) : (
-        <EmptyState>Nenhuma transacao encontrada.</EmptyState>
+        <EmptyState>Nenhuma transação encontrada.</EmptyState>
       )}
     </ScreenScroll>
   );

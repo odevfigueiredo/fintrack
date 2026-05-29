@@ -12,7 +12,7 @@ describe("shared validation", () => {
     expect(parsed.email).toBe("ana@example.com");
   });
 
-  it("rejeita transacao sem valor positivo", () => {
+  it("rejeita transação sem valor positivo", () => {
     expect(() =>
       createTransactionSchema.parse({
         title: "Cafe",

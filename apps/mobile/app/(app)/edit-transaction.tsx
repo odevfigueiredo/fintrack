@@ -8,9 +8,9 @@ export default function EditTransactionScreen() {
   return (
     <ScreenScroll>
       <ScreenHeader
-        title="Editar transacao"
-        subtitle="Ajuste valor, categoria, data ou descricao mantendo o historico organizado."
-        badge="Revisao"
+        title="Editar transação"
+        subtitle="Ajuste valor, categoria, data ou descrição mantendo o histórico organizado."
+        badge="Revisão"
       />
       <TransactionForm transactionId={params.id} />
     </ScreenScroll>

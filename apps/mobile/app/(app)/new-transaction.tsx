@@ -5,9 +5,9 @@ export default function NewTransactionScreen() {
   return (
     <ScreenScroll>
       <ScreenHeader
-        title="Nova transacao"
+        title="Nova transação"
         subtitle="Registre uma receita ou despesa. Se estiver offline, o app salva no SQLite local."
-        badge="Lancamento"
+        badge="Lançamento"
       />
       <TransactionForm />
     </ScreenScroll>

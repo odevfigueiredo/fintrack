@@ -5,13 +5,13 @@ import { buildDashboardSummary } from "../services/dashboard.service";
 function tx(overrides: Partial<ApiTransaction>): ApiTransaction {
   return {
     id: overrides.id ?? crypto.randomUUID(),
-    title: overrides.title ?? "Transacao",
+    title: overrides.title ?? "Transação",
     amount: overrides.amount ?? 100,
     type: overrides.type ?? "expense",
     categoryId: overrides.categoryId ?? "cat-food",
     category: overrides.category ?? {
       id: overrides.categoryId ?? "cat-food",
-      name: "Alimentacao",
+      name: "Alimentação",
       color: "#22C55E",
       type: overrides.type ?? "expense"
     },
@@ -23,10 +23,10 @@ function tx(overrides: Partial<ApiTransaction>): ApiTransaction {
 }
 
 describe("buildDashboardSummary", () => {
-  it("calcula saldo, totais do mes e maior categoria de despesa", () => {
+  it("calcula saldo, totais do mês e maior categoria de despesa", () => {
     const summary = buildDashboardSummary(
       [
-        tx({ type: "income", amount: 5000, categoryId: "salary", category: { id: "salary", name: "Salario", color: "#14B8A6", type: "income" } }),
+        tx({ type: "income", amount: 5000, categoryId: "salary", category: { id: "salary", name: "Salário", color: "#14B8A6", type: "income" } }),
         tx({ type: "expense", amount: 1200, categoryId: "home", category: { id: "home", name: "Moradia", color: "#A78BFA", type: "expense" } }),
         tx({ type: "expense", amount: 300, categoryId: "food" }),
         tx({ type: "expense", amount: 500, categoryId: "home", category: { id: "home", name: "Moradia", color: "#A78BFA", type: "expense" } }),

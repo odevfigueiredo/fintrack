@@ -123,7 +123,7 @@ export default function CategoriesPage() {
             </div>
             <Button loading={loading} type="submit">
               <Plus className="h-4 w-4" />
-              {editingId ? "Salvar alteracoes" : "Adicionar"}
+              {editingId ? "Salvar alterações" : "Adicionar"}
             </Button>
           </form>
         </Card>
@@ -139,7 +139,7 @@ export default function CategoriesPage() {
                       <h3 className="truncate text-base font-semibold tracking-normal text-white">{category.name}</h3>
                       <p className="mt-1 text-sm text-slate-400">{category.type === "income" ? "Receita" : "Despesa"}</p>
                     </div>
-                    {category.isDefault ? <span className="rounded-md border border-white/10 px-2 py-1 text-xs text-slate-400">Padrao</span> : null}
+                    {category.isDefault ? <span className="rounded-md border border-white/10 px-2 py-1 text-xs text-slate-400">Padrão</span> : null}
                   </div>
 
                   {!category.isDefault ? (

@@ -77,13 +77,13 @@ export default function HomeScreen() {
         </View>
         <View className="flex-row gap-3">
           <MetricPill label="Entradas" value={summary?.monthIncome ?? 0} tone="positive" />
-          <MetricPill label="Saidas" value={summary?.monthExpense ?? 0} tone="negative" />
+          <MetricPill label="Saídas" value={summary?.monthExpense ?? 0} tone="negative" />
         </View>
       </Card>
 
       <View className="flex-row gap-3">
-        <StatCard label="Receitas no mes" value={summary?.monthIncome ?? 0} tone="positive" />
-        <StatCard label="Despesas no mes" value={summary?.monthExpense ?? 0} tone="negative" />
+        <StatCard label="Receitas no mês" value={summary?.monthIncome ?? 0} tone="positive" />
+        <StatCard label="Despesas no mês" value={summary?.monthExpense ?? 0} tone="negative" />
       </View>
 
       <Card>
@@ -119,7 +119,7 @@ export default function HomeScreen() {
 
       <Card className="gap-4">
         <Text className="text-lg font-semibold text-white">Despesas por categoria</Text>
-        {summary?.categorySummary.length ? <CategoryChart data={summary.categorySummary} /> : <EmptyState>Nenhuma despesa no mes.</EmptyState>}
+        {summary?.categorySummary.length ? <CategoryChart data={summary.categorySummary} /> : <EmptyState>Nenhuma despesa no mês.</EmptyState>}
       </Card>
 
       <Card className="gap-4">

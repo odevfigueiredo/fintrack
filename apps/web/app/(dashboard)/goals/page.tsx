@@ -130,7 +130,7 @@ export default function GoalsPage() {
             <Input label="Prazo" type="date" value={form.deadline} onChange={(event) => setForm({ ...form, deadline: event.target.value })} required />
             <Button loading={loading} type="submit">
               <Plus className="h-4 w-4" />
-              {editingId ? "Salvar alteracoes" : "Adicionar"}
+              {editingId ? "Salvar alterações" : "Adicionar"}
             </Button>
           </form>
         </Card>

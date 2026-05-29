@@ -128,7 +128,7 @@ export default function TransactionsPage() {
     <div className="grid gap-6">
       <header>
         <h1 className="text-3xl font-semibold tracking-normal text-white">Transações</h1>
-        <p className="mt-1 text-sm text-slate-400">Cadastre receitas e despesas com filtros por mes, tipo e categoria.</p>
+        <p className="mt-1 text-sm text-slate-400">Cadastre receitas e despesas com filtros por mês, tipo e categoria.</p>
       </header>
 
       <ErrorBanner message={error} />
@@ -136,7 +136,7 @@ export default function TransactionsPage() {
       <section className="grid gap-4 xl:grid-cols-[0.8fr_1.2fr]">
         <Card>
           <div className="mb-5 flex items-center justify-between gap-3">
-            <h2 className="text-lg font-semibold tracking-normal text-white">{editingId ? "Editar transacao" : "Nova transacao"}</h2>
+            <h2 className="text-lg font-semibold tracking-normal text-white">{editingId ? "Editar transação" : "Nova transação"}</h2>
             {editingId ? (
               <Button type="button" variant="secondary" onClick={resetForm}>
                 <X className="h-4 w-4" />
@@ -168,14 +168,14 @@ export default function TransactionsPage() {
             <Textarea label="Descrição" value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })} />
             <Button loading={loading} type="submit">
               <Plus className="h-4 w-4" />
-              {editingId ? "Salvar alteracoes" : "Adicionar"}
+              {editingId ? "Salvar alterações" : "Adicionar"}
             </Button>
           </form>
         </Card>
 
         <Card>
           <div className="mb-5 grid gap-3 md:grid-cols-3">
-            <Input label="Mes" type="month" value={filters.month} onChange={(event) => setFilters({ ...filters, month: event.target.value })} />
+            <Input label="Mês" type="month" value={filters.month} onChange={(event) => setFilters({ ...filters, month: event.target.value })} />
             <Select label="Tipo" value={filters.type} onChange={(event) => setFilters({ ...filters, type: event.target.value, categoryId: "" })}>
               <option value="">Todos</option>
               <option value="expense">Despesa</option>
@@ -200,7 +200,7 @@ export default function TransactionsPage() {
                     <th className="py-3 pr-4 font-medium">Categoria</th>
                     <th className="py-3 pr-4 font-medium">Data</th>
                     <th className="py-3 pr-4 text-right font-medium">Valor</th>
-                    <th className="py-3 text-right font-medium">Acoes</th>
+                    <th className="py-3 text-right font-medium">Ações</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -228,7 +228,7 @@ export default function TransactionsPage() {
               </table>
             </div>
           ) : (
-            <EmptyState>Nenhuma transacao encontrada.</EmptyState>
+            <EmptyState>Nenhuma transação encontrada.</EmptyState>
           )}
         </Card>
       </section>

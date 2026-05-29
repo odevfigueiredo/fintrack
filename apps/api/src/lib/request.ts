@@ -13,7 +13,7 @@ export function requireParam(request: Request, name: string) {
   const value = request.params[name];
 
   if (typeof value !== "string" || value.length === 0) {
-    throw new AppError(`Parametro ${name} invalido`, 400);
+    throw new AppError(`Parâmetro ${name} inválido`, 400);
   }
 
   return value;

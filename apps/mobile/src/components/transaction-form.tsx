@@ -83,7 +83,7 @@ export function TransactionForm({ transactionId }: { transactionId?: string }) {
         const result = await createTransactionWithOfflineFallback(parsed.data);
 
         if (result.offline) {
-          setInfo("Sem conexao: transacao salva localmente para sincronizar depois.");
+          setInfo("Sem conexão: transação salva localmente para sincronizar depois.");
         }
       }
 
@@ -150,7 +150,7 @@ export function TransactionForm({ transactionId }: { transactionId?: string }) {
 
       <Field label="Descrição" value={form.description} onChangeText={(value) => setForm({ ...form, description: value })} placeholder="Opcional" />
       <Button loading={loading} onPress={submit}>
-        {transactionId ? "Salvar alteracoes" : "Salvar transacao"}
+        {transactionId ? "Salvar alterações" : "Salvar transação"}
       </Button>
     </Card>
   );

@@ -101,11 +101,11 @@ export default function CategoriesScreen() {
 
       <Card className="gap-4">
         <Text className="text-lg font-semibold text-white">{editingId ? "Editar categoria" : "Nova categoria"}</Text>
-        <Field label="Nome" value={form.name} onChangeText={(name) => setForm({ ...form, name })} placeholder="Alimentacao" />
+        <Field label="Nome" value={form.name} onChangeText={(name) => setForm({ ...form, name })} placeholder="Alimentação" />
         <Field label="Cor" value={form.color} onChangeText={(color) => setForm({ ...form, color })} placeholder="#22D3EE" />
         <Segmented value={form.type} onChange={(type) => setForm({ ...form, type })} />
         <Button loading={loading} onPress={submit}>
-          {editingId ? "Salvar alteracoes" : "Adicionar"}
+          {editingId ? "Salvar alterações" : "Adicionar"}
         </Button>
         {editingId ? (
           <Button variant="secondary" onPress={reset}>
@@ -126,7 +126,7 @@ export default function CategoriesScreen() {
                     <Text className="text-xs text-slate-400">{category.type === "income" ? "Receita" : "Despesa"}</Text>
                   </View>
                 </View>
-                {category.isDefault ? <Text className="rounded-md border border-white/10 px-2 py-1 text-xs text-slate-400">Padrao</Text> : null}
+                {category.isDefault ? <Text className="rounded-md border border-white/10 px-2 py-1 text-xs text-slate-400">Padrão</Text> : null}
               </View>
               {!category.isDefault ? (
                 <View className="flex-row gap-2">

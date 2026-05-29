@@ -18,9 +18,9 @@ export default function AppLayout() {
         }}
       >
         <Stack.Screen name="home" options={{ title: "Dashboard" }} />
-        <Stack.Screen name="transactions" options={{ title: "Transacoes" }} />
-        <Stack.Screen name="new-transaction" options={{ title: "Nova transacao", animation: "slide_from_bottom" }} />
-        <Stack.Screen name="edit-transaction" options={{ title: "Editar transacao", animation: "slide_from_bottom" }} />
+        <Stack.Screen name="transactions" options={{ title: "Transações" }} />
+        <Stack.Screen name="new-transaction" options={{ title: "Nova transação", animation: "slide_from_bottom" }} />
+        <Stack.Screen name="edit-transaction" options={{ title: "Editar transação", animation: "slide_from_bottom" }} />
         <Stack.Screen name="categories" options={{ title: "Categorias" }} />
         <Stack.Screen name="goals" options={{ title: "Metas" }} />
         <Stack.Screen name="profile" options={{ title: "Perfil" }} />

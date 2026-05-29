@@ -36,7 +36,7 @@ export default function DashboardPage() {
       <header className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
         <div>
           <h1 className="text-3xl font-semibold tracking-normal text-white">Dashboard</h1>
-          <p className="mt-1 text-sm text-slate-400">Resumo financeiro, tendencias e ultimas movimentacoes.</p>
+          <p className="mt-1 text-sm text-slate-400">Resumo financeiro, tendências e últimas movimentações.</p>
         </div>
         <Button variant="secondary" className="self-start md:self-auto" onClick={load} loading={loading}>
           <RefreshCw className="h-4 w-4" />
@@ -48,8 +48,8 @@ export default function DashboardPage() {
 
       <section className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
         <StatCard label="Saldo atual" value={summary?.balance ?? 0} />
-        <StatCard label="Receitas no mes" value={summary?.monthIncome ?? 0} tone="positive" />
-        <StatCard label="Despesas no mes" value={summary?.monthExpense ?? 0} tone="negative" />
+        <StatCard label="Receitas no mês" value={summary?.monthIncome ?? 0} tone="positive" />
+        <StatCard label="Despesas no mês" value={summary?.monthExpense ?? 0} tone="negative" />
         <Card>
           <p className="text-sm text-slate-400">Maior categoria de despesa</p>
           <p className="mt-3 text-xl font-semibold tracking-normal text-white">{summary?.highestExpenseCategory?.categoryName ?? "Sem dados"}</p>
@@ -77,7 +77,7 @@ export default function DashboardPage() {
 
         <Card>
           <h2 className="mb-5 text-lg font-semibold tracking-normal text-white">Despesas por categoria</h2>
-          {summary?.categorySummary.length ? <CategoryChart data={summary.categorySummary} /> : <EmptyState>Nenhuma despesa no mes.</EmptyState>}
+          {summary?.categorySummary.length ? <CategoryChart data={summary.categorySummary} /> : <EmptyState>Nenhuma despesa no mês.</EmptyState>}
         </Card>
       </section>
 

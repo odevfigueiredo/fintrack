@@ -4,13 +4,13 @@ import bcrypt from "bcryptjs";
 const prisma = new PrismaClient();
 
 const defaultCategories = [
-  { name: "Alimentacao", color: "#22C55E", type: "expense" as const },
+  { name: "Alimentação", color: "#22C55E", type: "expense" as const },
   { name: "Transporte", color: "#38BDF8", type: "expense" as const },
   { name: "Moradia", color: "#A78BFA", type: "expense" as const },
-  { name: "Saude", color: "#FB7185", type: "expense" as const },
-  { name: "Educacao", color: "#F59E0B", type: "expense" as const },
+  { name: "Saúde", color: "#FB7185", type: "expense" as const },
+  { name: "Educação", color: "#F59E0B", type: "expense" as const },
   { name: "Lazer", color: "#F472B6", type: "expense" as const },
-  { name: "Salario", color: "#14B8A6", type: "income" as const },
+  { name: "Salário", color: "#14B8A6", type: "income" as const },
   { name: "Freelance", color: "#06B6D4", type: "income" as const },
   { name: "Investimentos", color: "#84CC16", type: "income" as const }
 ];
@@ -74,8 +74,8 @@ async function main() {
   if (!existingTransactions) {
     const categories = await prisma.category.findMany({ where: { userId: null } });
     
-    const salaryCategory = categories.find(c => c.name === "Salario")!;
-    const foodCategory = categories.find(c => c.name === "Alimentacao")!;
+    const salaryCategory = categories.find(c => c.name === "Salário")!;
+    const foodCategory = categories.find(c => c.name === "Alimentação")!;
     const transportCategory = categories.find(c => c.name === "Transporte")!;
     const housingCategory = categories.find(c => c.name === "Moradia")!;
 
