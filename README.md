@@ -2,15 +2,15 @@
 
 <div align="center">
   <p><a href="./README.en.md">🇺🇸 Read in English</a></p>
-  
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=900&lines=Rastreie+Receitas+e+Despesas;Construa+Metas+Financeiras;Analise+Relatórios+Mensais;Dashboard+Financeiro+Moderno" alt="Typing SVG" />
 
-  <br>
+  <p><strong>Dashboard financeiro pessoal para web e mobile.</strong></p>
 
+  <p>
   <img src="https://img.shields.io/badge/Status-Dashboard_Financeiro-0EA5E9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Categoria-FinTech-1D4ED8?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Versão-1.0.0-1E3A8A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Licença-MIT-181717?style=for-the-badge" />
+  </p>
 </div>
 
 ---
@@ -22,21 +22,9 @@
 O projeto inclui interfaces mobile e web, alimentadas por uma API REST e um banco de dados relacional.
 
 <div align="center">
-  <img src="screenshots/login.png" width="48%" alt="Tela de Login" />
-  <img src="screenshots/dashboard.png" width="48%" alt="Dashboard Principal" />
+  <img src="screenshots/dashboard.png" width="92%" alt="Dashboard web do FinTrack" />
   <br>
-  <em>Interfaces de Autenticação e Dashboard principal</em>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="screenshots/mobile/login.png" width="24%" alt="Login mobile" />
-  <img src="screenshots/mobile/dashboard.png" width="24%" alt="Dashboard mobile" />
-  <img src="screenshots/mobile/transacoes.png" width="24%" alt="Transações mobile" />
-  <img src="screenshots/mobile/nova-transacao.png" width="24%" alt="Nova transação mobile" />
-  <br>
-  <em>App mobile React Native validado, com hotbar inferior e fluxo de transações</em>
+  <sub>Dashboard web como ponto de entrada visual do projeto.</sub>
 </div>
 
 ---
@@ -217,34 +205,104 @@ GET    /dashboard/summary
 
 ## 📸 Galeria
 
+### Web
+
 <div align="center">
-  <h3>Mobile</h3>
-  <img src="screenshots/mobile/dashboard.png" width="24%" alt="Dashboard mobile" />
-  <img src="screenshots/mobile/transacoes.png" width="24%" alt="Transações mobile" />
-  <img src="screenshots/mobile/nova-transacao.png" width="24%" alt="Nova transação mobile" />
-  <img src="screenshots/mobile/metas.png" width="24%" alt="Metas mobile" />
-
-  <br><br>
-
-  <img src="screenshots/mobile/categorias.png" width="24%" alt="Categorias mobile" />
-  <img src="screenshots/mobile/configuracoes.png" width="24%" alt="Configurações mobile" />
-
-  <br><br>
-
-  <h3>Transações</h3>
-  <img src="screenshots/transacoes.png" width="100%" alt="Transações" />
-
-  <br><br>
-
-  <h3>Categorias e Metas</h3>
-  <img src="screenshots/categorias.png" width="48%" alt="Categorias" />
-  <img src="screenshots/metas.png" width="48%" alt="Metas" />
-
-  <br><br>
-
-  <h3>Configurações</h3>
-  <img src="screenshots/configuracoes.png" width="100%" alt="Configurações" />
+  <img src="screenshots/transacoes.png" width="92%" alt="Tela web de transações" />
+  <br>
+  <sub>Transações com filtros, resumo e lista detalhada.</sub>
 </div>
+
+<br>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="screenshots/categorias.png" width="100%" alt="Tela web de categorias" />
+      <br>
+      <sub>Categorias</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="screenshots/metas.png" width="100%" alt="Tela web de metas" />
+      <br>
+      <sub>Metas</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="screenshots/configuracoes.png" width="100%" alt="Tela web de configurações" />
+      <br>
+      <sub>Configurações</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="screenshots/login.png" width="100%" alt="Tela web de login" />
+      <br>
+      <sub>Login</sub>
+    </td>
+  </tr>
+</table>
+
+### Mobile
+
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <img src="screenshots/mobile/dashboard.png" width="100%" alt="Dashboard mobile" />
+      <br>
+      <sub>Dashboard</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="screenshots/mobile/transacoes.png" width="100%" alt="Transações mobile" />
+      <br>
+      <sub>Transações</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="screenshots/mobile/nova-transacao.png" width="100%" alt="Nova transação mobile" />
+      <br>
+      <sub>Nova transação</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="screenshots/mobile/metas.png" width="100%" alt="Metas mobile" />
+      <br>
+      <sub>Metas</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary>Ver telas complementares</summary>
+  <br>
+  <table>
+    <tr>
+      <td width="25%" align="center">
+        <img src="screenshots/mobile/login.png" width="100%" alt="Login mobile" />
+        <br>
+        <sub>Login</sub>
+      </td>
+      <td width="25%" align="center">
+        <img src="screenshots/mobile/registrar.png" width="100%" alt="Registro mobile" />
+        <br>
+        <sub>Registro</sub>
+      </td>
+      <td width="25%" align="center">
+        <img src="screenshots/mobile/categorias.png" width="100%" alt="Categorias mobile" />
+        <br>
+        <sub>Categorias</sub>
+      </td>
+      <td width="25%" align="center">
+        <img src="screenshots/mobile/configuracoes.png" width="100%" alt="Configurações mobile" />
+        <br>
+        <sub>Configurações</sub>
+      </td>
+    </tr>
+  </table>
+
+  <div align="center">
+    <img src="screenshots/registrar.png" width="72%" alt="Tela web de registro" />
+    <br>
+    <sub>Registro web</sub>
+  </div>
+</details>
 
 ---
 
