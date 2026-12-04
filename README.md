@@ -13,6 +13,8 @@
   </p>
 </div>
 
+[![Quality checks](https://github.com/odevfigueiredo/fintrack/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/odevfigueiredo/fintrack/actions/workflows/ci.yml)
+
 ---
 
 ## 💸 Sobre
